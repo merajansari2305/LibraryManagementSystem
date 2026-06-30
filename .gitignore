@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+
+# Java
+*.class
+
+# VS Code
+.vscode/
+
+# Eclipse
+.project
+.classpath
+.settings/
+bin/
+
+# IntelliJ
+.idea/
+*.iml
+
+# MySQL Connector (download separately)
+mysql-connector-*.jar
